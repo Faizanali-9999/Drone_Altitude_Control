@@ -1,0 +1,15 @@
+# MATLAB temporary files
+*.asv
+*.m~
+*.slxc
+
+# MATLAB generated folders
+slprj/
+codegen/
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# macOS files
+.DS_Store
